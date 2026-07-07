@@ -437,6 +437,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- <img height="12" width="12" src="https://themcpindex.com/favicon.ico" alt="MCP Index Logo" /> [MCP Index](https://themcpindex.com) - Searchable web directory of 15,300+ MCP servers with health checks, categories, and one-line install commands.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
